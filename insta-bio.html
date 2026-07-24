@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Insta Bio-Link Page</title>
+  </head>
+  <body>
+    <!-- Task 10 & 11: heading that turns green on load -->
+    <h2 id="foodHeading">Top 3 Food Apps</h2>
+
+    <!-- Task 7 & 8: button showing name and favorite app -->
+    <button id="showBioBtn">Show Bio</button>
+
+    <!-- Task 9: button showing a simple greeting -->
+    <button id="showGreetingBtn">Show Greeting</button>
+
+    <script>
+      // Task 3: alert on page load
+      // Task 12: this is the message you'll edit + refresh via Live Server
+      window.onload = function () {
+        // alert("Welcome to your Insta Bio-Link Page!");
+        alert("Welcome to your Insta Bio-Link Page, made by Sappy!");
+      };
+
+      // Task 10 & 11: select the heading and change its color to green
+      document.querySelector("#foodHeading").style.color = "green";
+
+      // Task 7 & 8: button click shows name + favorite app
+      document
+        .querySelector("#showBioBtn")
+        .addEventListener("click", function () {
+          alert("Name: Sappy\nFavorite App: YouTube");
+        });
+
+      // Task 9: button click shows a greeting
+      document
+        .querySelector("#showGreetingBtn")
+        .addEventListener("click", function () {
+          alert("Hello from JS!");
+        });
+    </script>
+  </body>
+</html>
